@@ -1,35 +1,52 @@
-Semantic HTML Structure (Replacing Divs)
-<link rel="stylesheet" href="css/style.css">
-<script src="js.script.js"></script>
-!
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>My First Webpage</title>
- <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laura Molloy | Web Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Rufina:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
- <header class="site-header">
-      <h1>Hello World</h1>
-     <nav>
-         <a href="about">About</a>
-         <a href="work">Work</a>
-         <a href="contact">Contact</a>
-     </nav>
- </header>
- <main>
-     <section class="hero">
-         <h2>Designing simple, clear websites</h2>
-         <p>This is our hero section. We'll design it later in Figma.</p>
-     </section>
-     <section id="about">
-         <h2>About</h2>
-         <p>Short paragraph about who you are.</p>
-     </section>
- </main>
- <footer>
-     <p>© 2026 Your Name</p>
- </footer>
 
+  <header class="site-header">
+    <a href="#" class="logo">Laura Molloy</a>
+    <nav class="main-nav">
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Portfolio</a>
+      <a href="#">About</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <a href="#" class="button button-portfolio">Portfolio</a>
+    </section>
+
+    <section class="content">
+      <h2>Content Section</h2>
+      <p>This is part of the content section.</p>
+    </section>
+
+    <div class="about-link">
+      <a href="#" class="button button-about">About Me</a>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <a href="#" class="social-icon" aria-label="Instagram">
+      <img src="images/instagram.svg" alt="" width="24" height="24">
+    </a>
+    <a href="#" class="social-icon" aria-label="LinkedIn">
+      <img src="images/linkedin.svg" alt="" width="24" height="24">
+    </a>
+  </footer>
+  <p>© 2026 Laura Molloy</p>
+
+</body>
+</html>

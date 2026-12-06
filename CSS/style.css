@@ -1,24 +1,205 @@
+/* Colors and fonts from the Week 5 Figma design */
+:root {
+  --nav-blue: #a5bdf9;
+  --button-blue: #bdd0ff;
+  --lavender: #ecdfff;
+  --hero-gray: #d9d9d9;
+  --text-dark: #2d2e2e;
+
+  --font-heading: "Rufina", Georgia, serif;
+  --font-body: "Lato", Arial, Helvetica, sans-serif;
+
+  --side-space: 87px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
 body {
-margin: 0;
-font-family: Arial, Helvetica, sans-serif;
-line-height: 1.6;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-body);
+  color: var(--text-dark);
+  background: #fff;
 }
-site-header {
-padding: 24px;
-border-bottom: 1px solid #ddd;
+
+a {
+  color: inherit;
 }
-hero {
-padding: 64px 24px;
-background: #f5f5f5;
+
+/* Navigation bar */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 80px;
+  padding: 0 27px 0 11px;
+  background: var(--nav-blue);
+  color: #000;
 }
-section {
-padding: 40px 24px;
+
+.logo {
+  width: 146px;
+  font-family: var(--font-heading);
+  font-size: 36px;
+  line-height: 1;
+  text-decoration: none;
 }
-footer {
-padding: 24px;
-text-align: center;
-border-top: 1px solid #ddd;
+
+.main-nav {
+  display: flex;
+  gap: 9px;
 }
-h1,h2 {
-line-height: 1.2;
+
+.main-nav a {
+  width: 146px;
+  font-weight: 700;
+  font-size: 20px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.main-nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main area */
+main {
+  flex: 1;
+  padding: 74px var(--side-space) 0;
+}
+
+/* Hero */
+.hero {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  height: 395px;
+  padding-bottom: 37px;
+  background: var(--hero-gray);
+  border-radius: 16px;
+}
+
+/* Buttons */
+.button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  height: 50px;
+  padding: 18px 24px;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 1;
+  color: #000;
+  text-decoration: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.button:hover {
+  filter: brightness(0.95);
+}
+
+.button-portfolio {
+  width: 401px;
+  max-width: 100%;
+  background: var(--lavender);
+}
+
+.button-about {
+  width: 111px;
+  background: var(--button-blue);
+}
+
+/* Content section */
+.content {
+  max-width: 667px;
+  margin-top: 18px;
+  padding-left: 11px;
+}
+
+.content h2 {
+  margin: 0 0 16px;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 50px;
+  line-height: normal;
+}
+
+.content p {
+  max-width: 520px;
+  margin: 0;
+  font-size: 18px;
+  line-height: 22px;
+}
+
+.about-link {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 71px;
+  padding-right: 110px;
+  padding-bottom: 48px;
+}
+
+/* Footer */
+.site-footer {
+  display: flex;
+  gap: 16px;
+  height: 80px;
+  padding: 28px 22px;
+  background: var(--lavender);
+}
+
+.social-icon {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.social-icon img {
+  display: block;
+}
+
+/* Smaller screens */
+@media (max-width: 900px) {
+  :root {
+    --side-space: 24px;
+  }
+
+  .site-header {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .main-nav {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .main-nav a {
+    width: auto;
+  }
+
+  main {
+    padding-top: 32px;
+  }
+
+  .hero {
+    height: 260px;
+  }
+
+  .content h2 {
+    font-size: 36px;
+  }
+
+  .about-link {
+    margin-top: 40px;
+    padding-right: 0;
+  }
 }
